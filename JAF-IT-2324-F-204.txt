@@ -1,0 +1,6 @@
+AL Results Checking Simple Website
+
+Pages in Website
+1.index.html (The sleek user interface)
+2.script.js (The AJAX engine that fetches data without reloading the page)
+3.results.php (The server-side backend that processes the request—mocked here for demonstration)
